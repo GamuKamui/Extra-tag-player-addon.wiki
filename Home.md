@@ -1,1 +1,1 @@
-Welcome to the Extra-tag-player-addon wiki!
+書く予定です
